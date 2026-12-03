@@ -6,9 +6,32 @@
     <title>HES/inloggning.se</title>
     <link rel="stylesheet" href="HES.css">
 </head>
+
+<header>
+    <h1>Välkommen till Hyr En Sparkcykel!!!</h1>
+</header>
+
 <body>
-    <input type="username" id="username" placeholder="Ange Användarnamn : "> <button id="loginButton">Logga in</button>
-    <input type="password" id="password" placeholder="Ange Lösenord : "> <button id="loginButton">Logga in</button>
+    <div class="knappar">
+    <button class="Hyra" id="Hyra">Hyr en Sparkcykel</button>
+    <button class="LogIn" id="LogIn">Logga in</button>
+    <button class="MainPage" id="MainPage">Huvudsida</button>
+</div>
+
+    <div class="inloggadRubrik" id="inloggadRubrik"><p></p></div>
+
+<div class="inloggKnappar">
+    <div><input type="username" id="username" placeholder="Ange Användarnamn : "> </div>
+    <br>
+    <div><input type="password" id="password" placeholder="Ange Lösenord : "> </div>
+    <br>
+    <div><button id="loginButton">Logga in</button></div>
+</div>
+
+<footer>
+    <p>HES.se – Enklare resor, grönare framtid! 🌱</p>
+</footer>
+
 </body>
 <script src="HES.js"></script>
 </html>
