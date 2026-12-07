@@ -1,28 +1,21 @@
+const loggadIn = false;
 const LogIn = document.getElementById("LogIn");
 LogIn.addEventListener("click", function() {
-    window.location.href = "inloggning.html";
+    window.location.href = "inloggning.html?loggadIn=" + encodeURIComponent(loggadIn);
 });
 const MainPage = document.getElementById("MainPage");
 MainPage.addEventListener("click", function() {
-    window.location.href = "HES.html";
+    window.location.href = "HES.html?loggadIn=" + encodeURIComponent(loggadIn);
 });
 const inloggadRubrik= document.getElementById("inloggadRubrik");
 
-const loggadIn = false;
-
-
-const loginButton = document.getElementById("loginButton");
-loginButton.addEventListener("click", function() {
-    const username = document.getElementById("username").value;
-    const password = document.getElementById("password").value;
-
-
-    if (username == "test" && password == "hej123") {
-        window.location.href = "inloggad.html";
-        loggadIn = true ;
-            }
-
-        else{
-            alert("Fel användarnamn eller lösenord. Försök igen.");
+    const Hyra = document.getElementById("Hyra");
+    Hyra.addEventListener("click", function() {
+        if (loggadIn == true) {
+            window.location.href = "hyra.html";
+        }else{
+            alert("Du måste logga in för att hyra en sparkcykel.");
         }
     });
+    
+
