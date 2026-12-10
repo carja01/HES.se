@@ -1,4 +1,4 @@
-const loggadIn = false;
+let loggadIn = false;
 const LogIn = document.getElementById("LogIn");
 LogIn.addEventListener("click", function() {
     window.location.href = "inloggning.html?loggadIn=" + encodeURIComponent(loggadIn);
@@ -11,7 +11,10 @@ const inloggadRubrik= document.getElementById("inloggadRubrik");
 
     const Hyra = document.getElementById("Hyra");
     Hyra.addEventListener("click", function() {
-        if (loggadIn == true) {
+
+        const TrueFalse = sessionStorage.getItem("loggadIn")===true;
+
+        if (TrueFalse) {
             window.location.href = "hyra.html";
         }else{
             alert("Du måste logga in för att hyra en sparkcykel.");
