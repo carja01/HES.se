@@ -1,18 +1,19 @@
 let loggadIn = false;
+let TrueFalse = false;
 const LogIn = document.getElementById("LogIn");
 LogIn.addEventListener("click", function() {
-    window.location.href = "inloggning.html?loggadIn=" + encodeURIComponent(loggadIn);
+    window.location.href = "inloggning.html?loggadIn=";
 });
 const MainPage = document.getElementById("MainPage");
 MainPage.addEventListener("click", function() {
-    window.location.href = "HES.html?loggadIn=" + encodeURIComponent(loggadIn);
+    window.location.href = "HES.html?loggadIn=";
 });
 const inloggadRubrik= document.getElementById("inloggadRubrik");
 
     const Hyra = document.getElementById("Hyra");
     Hyra.addEventListener("click", function() {
 
-        const TrueFalse = sessionStorage.getItem("loggadIn")===true;
+        TrueFalse = sessionStorage.getItem("loggadIn");
 
         if (TrueFalse) {
             window.location.href = "hyra.html";

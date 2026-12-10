@@ -96,3 +96,21 @@ footer{
     background-color: rgba(114, 92, 73, 0.7);
     transition: 0.5s;
 }
+.Välkommen{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    margin-top:20%;
+    scale:250%;
+    margin-left:40%;
+    margin-right:40%;
+    background-color: rgb(255, 230, 194);
+    border: 2px solid rgb(105, 74, 49);
+}
+.title{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    margin-top:10%;
+}
